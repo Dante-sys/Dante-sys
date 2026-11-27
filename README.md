@@ -15,8 +15,11 @@ I build tools for workflows that people actually run: preparing documents, revie
 - **[Service Desk API](https://github.com/Dante-sys/service-desk-api)** — Python and FastAPI; request state transitions, filtering, pagination, and reporting. SQLite for local runs; a PostgreSQL Compose setup is included.
 - **[Course Review Desk](https://github.com/Dante-sys/course-approval-workflow)** — Vue 3 and TypeScript; a review queue with decision history and documented acceptance criteria, backed by synthetic data.
 
-## Coursework
+## Selected coursework
 
+- **[Cryptography](https://www.coursera.org/account/accomplishments/verify/TNP03RV8FYLZ?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course)** · University of Maryland, College Park, Coursera (2025).
+- **[Asymmetric Cryptography and Key Management](https://www.coursera.org/account/accomplishments/verify/UV1UUR1XBHT0?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course)** · University of Colorado System, Coursera (2025).
+- **[Introduction to Cybersecurity Essentials](https://www.coursera.org/account/accomplishments/verify/O11Y73AENFL5?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course)** · IBM, Coursera (2025).
 - **Networking Basics** · Cisco Networking Academy (course completion, 2025).
 
 [Explore public repositories](https://github.com/Dante-sys?tab=repositories)
