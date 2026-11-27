@@ -17,6 +17,6 @@ I build tools for workflows that people actually run: preparing documents, revie
 
 ## Coursework
 
-- **Networking Basics**, Cisco Networking Academy (course completion).
+- **Networking Basics** · Cisco Networking Academy (course completion, 2025).
 
 [Explore public repositories](https://github.com/Dante-sys?tab=repositories)
