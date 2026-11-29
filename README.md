@@ -8,7 +8,7 @@ I build tools for workflows that people actually run: preparing documents, revie
 | Project | What to look at |
 | --- | --- |
 | **[EDM-SU](https://github.com/Dante-sys/EDM-SU)** · [Live demo](https://dante-sys.github.io/EDM-SU/) | Browser-based DOCX formatting. A multilingual flow for reviewing cover pages, applying document settings, and downloading a corrected copy. |
-| **[Syllabus](https://github.com/Dante-sys/syllabus-site)** · [Live demo](https://dante-sys.github.io/syllabus-site/) | University workflow for drafting, reviewing, and exporting course syllabi. Public interface demo; private source is not included. |
+| **[Syllabus](https://github.com/Dante-sys/syllabus-site)** · [Project site](https://dante-sys.github.io/syllabus-site/) | University syllabus editor with 13 sections, assessment limits, and Word export. The editor requires sign-in; private source is not included. |
 
 ## Technical demos
 
